@@ -1,0 +1,109 @@
+.hero {
+  background-color: #0eb4c1;
+  padding: 60px 0;
+  margin-bottom: 66px;
+}
+.heroContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+.heroTitle {
+  color: #fff;
+  max-width: 550px;
+}
+.heroTitle h2 {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.heroTitle p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #f0f0f0;
+}
+.heroTitle a {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #DE2E54;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+.heroTitle a:hover {
+  background-color: #d62828;
+}
+.heroContainer img {
+  max-width: 380px;
+  height: auto;
+}
+
+.cta {
+  background-color: #0eb4c1;
+  padding: 60px 0;
+  text-align: center;
+}
+.ctaContainer h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 30px;
+}
+.ctaCol {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.ctaCol a {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 2px solid #fff;
+  border-radius: 6px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.ctaCol a:hover {
+  background-color: #fff;
+  color: #0eb4c1;
+}
+
+.footer {
+  background-color: #222;
+  padding: 20px 0;
+}
+.footerContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footerContainer img {
+  width: 120px;
+  height: auto;
+}
+.footerNav {
+  display: flex;
+  gap: 25px;
+}
+.footerNav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 15px;
+  transition: color 0.3s;
+}
+.footerNav a:hover {
+  color: #0eb4c1;
+}
